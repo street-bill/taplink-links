@@ -1,0 +1,989 @@
+{
+ "navn": "Pizzabakeren Gåseid",
+ "retter": [
+  {
+   "kategori": "Pizza",
+   "navn": "01 Den enkle (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus",
+   "pris": "40cm 189 kr / 30cm 137 kr / 20cm 65 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "01 Den enkle (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus",
+   "pris": "189 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "02 Kvess (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, skinke, sjampinjong",
+   "pris": "40cm 219 kr / 30cm 164 kr / 20cm 72 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "02 Kvess (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, skinke, sjampinjong",
+   "pris": "219 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "03 Drømmen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, rød paprika",
+   "pris": "40cm 233 kr / 30cm 174 kr / 20cm 76 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "03 Drømmen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, rød paprika",
+   "pris": "233 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "04 Pizzabakeren Spesial (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, bacon",
+   "pris": "40cm 259 kr / 30cm 190 kr / 20cm 83 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "04 Pizzabakeren Spesial (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, bacon",
+   "pris": "259 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "05 Snadder (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, ananas",
+   "pris": "40cm 253 kr / 30cm 188 kr / 20cm 80 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "05 Snadder (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, ananas",
+   "pris": "253 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "06 Mix (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperoni, løk, rød paprika",
+   "pris": "40cm 253 kr / 30cm 188 kr / 20cm 80 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "06 Mix (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperoni, løk, rød paprika",
+   "pris": "253 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "07 Meksikaneren (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, hvitløk, mais, chili, nacho chips",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "07 Meksikaneren (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, hvitløk, mais, chili, nacho chips",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "08 Biffen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, bacon, hvitløk",
+   "pris": "40cm 285 kr / 30cm 200 kr / 20cm 90 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "08 Biffen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, bacon, hvitløk",
+   "pris": "285 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "09 Den marinerte (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, sjampinjong, løk",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "09 Den marinerte (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, sjampinjong, løk",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "10 Peppersvennen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperbiff, sjampinjong, løk, rød paprika",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "10 Peppersvennen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperbiff, sjampinjong, løk, rød paprika",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "11 Flammen (40/30/20 cm)",
+   "beskrivelse": "Ost, tacosaus, kjøttdeig, jalapeño, nacho chips",
+   "pris": "40cm 289 kr / 30cm 203 kr / 20cm 91 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "11 Flammen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tacosaus, kjøttdeig, jalapeño, nacho chips",
+   "pris": "289 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "12 Tacokyllingen (40/30/20 cm)",
+   "beskrivelse": "Ost, tacosaus, marinert kylling, jalapeño, nacho chips",
+   "pris": "40cm 289 kr / 30cm 203 kr / 20cm 92 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "12 Tacokyllingen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tacosaus, marinert kylling, jalapeño, nacho chips",
+   "pris": "289 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "13 Kokkens kylling (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, løk, mais, sjampinjong",
+   "pris": "40cm 273 kr / 30cm 195 kr / 20cm 86 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "13 Kokkens kylling (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, løk, mais, sjampinjong",
+   "pris": "273 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "14 Kokkens favoritt (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, luksusbacon, ananas",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "14 Kokkens favoritt (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, luksusbacon, ananas",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "16 Luksuskylling (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, luksusbacon, løk, rød paprika",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "16 Luksuskylling (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, luksusbacon, løk, rød paprika",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "17 Kyllingfarmen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, chili, pesto, rødløk",
+   "pris": "40cm 285 kr / 30cm 200 kr / 20cm 90 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "17 Kyllingfarmen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, chili, pesto, rødløk",
+   "pris": "285 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "18 Vegetarianeren (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, sjampinjong, rød paprika, mais, vårløk",
+   "pris": "40cm 215 kr / 30cm 157 kr / 20cm 70 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "18 Vegetarianeren (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, sjampinjong, rød paprika, mais, vårløk",
+   "pris": "215 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "20 Drengen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, skinke, bacon",
+   "pris": "40cm 249 kr / 30cm 179 kr / 20cm 79 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "20 Drengen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, skinke, bacon",
+   "pris": "249 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "21 Mr.X (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, pepperoni, løk, ananas",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "21 Mr.X (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, kjøttdeig, pepperoni, løk, ananas",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "22 Chorizo Spesial (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, chorizo, marinert biff, løk",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "22 Chorizo Spesial (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, chorizo, marinert biff, løk",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "23 Dobbeldekker (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, skinke, kjøttdeig, oregano",
+   "pris": "40cm 263 kr / 30cm 189 kr / 20cm 83 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "23 Dobbeldekker (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, skinke, kjøttdeig, oregano",
+   "pris": "263 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "24 Heit kylling (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, sterk og marinert kylling, bacon, ananas",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "24 Heit kylling (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, sterk og marinert kylling, bacon, ananas",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "25 Chorizoen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, chorizo, pesto, oregano, rød paprika",
+   "pris": "40cm 289 kr / 30cm 203 kr / 20cm 92 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "25 Chorizoen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, chorizo, pesto, oregano, rød paprika",
+   "pris": "289 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "26 Tospannet (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperoni, skinke, ananas",
+   "pris": "40cm 249 kr / 30cm 181 kr / 20cm 80 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "26 Tospannet (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperoni, skinke, ananas",
+   "pris": "249 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "28 Hottentoppen (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperbiff, pepperoni, rød paprika",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "28 Hottentoppen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, pepperbiff, pepperoni, rød paprika",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "31 Kruttsterk (40/30/20 cm)",
+   "beskrivelse": "Ost, chili-tomatsaus, sterk marinert kylling, rødløk, jalapeño",
+   "pris": "40cm 273 kr / 30cm 195 kr / 20cm 86 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "31 Kruttsterk (glutenfri 30 cm)",
+   "beskrivelse": "Ost, chili-tomatsaus, sterk marinert kylling, rødløk, jalapeño",
+   "pris": "273 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "33 Kyllingkebaben (40/30/20 cm)",
+   "beskrivelse": "Ost, chili-tomatsaus, krydret kylling, mais, rødløk, jalapeño, kebabdressing",
+   "pris": "40cm 287 kr / 30cm 202 kr / 20cm 91 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "selleri",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "33 Kyllingkebaben (glutenfri 30 cm)",
+   "beskrivelse": "Ost, chili-tomatsaus, krydret kylling, mais, rødløk, jalapeño, kebabdressing",
+   "pris": "287 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "selleri",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "34 Kokkens BBQ (40/30/20 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, rødløk, BBQ saus",
+   "pris": "40cm 267 kr / 30cm 193 kr / 20cm 86 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "soja",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "34 Kokkens BBQ (glutenfri 30 cm)",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, rødløk, BBQ saus",
+   "pris": "267 kr",
+   "allergener": [
+    "maelk",
+    "soja",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "35 Krydderplanten (40/30/20 cm)",
+   "beskrivelse": "Ost, chili-tomatsaus, krydret planteprotein, rødløk, pesto",
+   "pris": "40cm 287 kr / 30cm 202 kr / 20cm 91 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "35 Krydderplanten (glutenfri 30 cm)",
+   "beskrivelse": "Ost, chili-tomatsaus, krydret planteprotein, rødløk, pesto",
+   "pris": "287 kr",
+   "allergener": [
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "50 Spekeskinka (40/30/20 cm)",
+   "beskrivelse": "Ost, hvit saus, spekeskinke, rødløk, vårløk",
+   "pris": "40cm 263 kr / 30cm 189 kr / 20cm 83 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "50 Spekeskinka (glutenfri 30 cm)",
+   "beskrivelse": "Ost, hvit saus, spekeskinke, rødløk, vårløk",
+   "pris": "263 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "51 Tøffingen (40/30/20 cm)",
+   "beskrivelse": "Ost, hvit saus, sterk marinert kylling, pepperoni, rødløk, chili, vårløk",
+   "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "51 Tøffingen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, hvit saus, sterk marinert kylling, pepperoni, rødløk, chili, vårløk",
+   "pris": "283 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "52 Veggis (40/30/20 cm)",
+   "beskrivelse": "Ost, hvit saus, rød paprika, mais, rødløk, chili, hvitløk, vårløk",
+   "pris": "40cm 237 kr / 30cm 172 kr / 20cm 76 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "52 Veggis (glutenfri 30 cm)",
+   "beskrivelse": "Ost, hvit saus, rød paprika, mais, rødløk, chili, hvitløk, vårløk",
+   "pris": "237 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza",
+   "navn": "53 Kyllingdrømmen (40/30/20 cm)",
+   "beskrivelse": "Ost, hvit saus, krydret kylling, bacon, løk, sjampinjong, hvitløk",
+   "pris": "40cm 287 kr / 30cm 202 kr / 20cm 91 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Pizza glutenfri",
+   "navn": "53 Kyllingdrømmen (glutenfri 30 cm)",
+   "beskrivelse": "Ost, hvit saus, krydret kylling, bacon, løk, sjampinjong, hvitløk",
+   "pris": "287 kr",
+   "allergener": [
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Vegansk pizza",
+   "navn": "V-GF01 Den enkle vegansk (glutenfri 30 cm)",
+   "beskrivelse": "Vegansk osteerstatning, tomatsaus; melke- og glutenfri bunn",
+   "pris": "194 kr",
+   "allergener": [
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Vegansk pizza",
+   "navn": "V-GF18 Vegetarianeren vegansk (glutenfri 30 cm)",
+   "beskrivelse": "Vegansk ost, tomatsaus, sjampinjong, rød paprika, mais, vårløk; glutenfri bunn",
+   "pris": "220 kr",
+   "allergener": [
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "101 Den single",
+   "beskrivelse": "Ost, tomatsaus, oregano; tynn bunn",
+   "pris": "99 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "102 Vinneren",
+   "beskrivelse": "Ost, tomatsaus, pepperoni, rødløk, rød paprika, mais, oregano; tynn bunn",
+   "pris": "125 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "103 Favoritten",
+   "beskrivelse": "Ost, tomatsaus, skinke, sjampinjong, oregano; tynn bunn",
+   "pris": "125 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "104 Opplevelsen",
+   "beskrivelse": "Ost, tomatsaus, chorizo, rødløk, pesto, oregano; tynn bunn",
+   "pris": "135 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "106 Blandingen",
+   "beskrivelse": "Ost, tomatsaus, marinert kylling, pepperoni, rødløk, oregano; tynn bunn",
+   "pris": "135 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "107 Løsningen",
+   "beskrivelse": "Ost, tomatsaus, marinert biff, rødløk, sjampinjong, oregano; tynn bunn",
+   "pris": "135 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "108 Entusiasten",
+   "beskrivelse": "Ost, tomatsaus, rødløk, sjampinjong, mais, vårløk, oregano; tynn bunn",
+   "pris": "135 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "selleri"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Porsjonspizza",
+   "navn": "150 Sprekingen",
+   "beskrivelse": "Ost, hvit saus, spekeskinke, rødløk, chili, vårløk, oregano; tynn bunn",
+   "pris": "125 kr",
+   "allergener": [
+    "gluten",
+    "maelk",
+    "sennep",
+    "aeg"
+   ],
+   "kan_indeholde": [],
+   "oplyst": true
+  },
+  {
+   "kategori": "Tilbehør",
+   "navn": "Dressing (Cyber Monday-tilbud: stor eller glutenfri pizza + dressing)",
+   "beskrivelse": "Tilbud: pizza + dressing samlet pris",
+   "pris": "209 kr",
+   "allergener": [],
+   "kan_indeholde": [],
+   "oplyst": false
+  }
+ ],
+ "anmeld_url": "https://search.google.com/local/writereview?placeid=ChIJq6qqqs_aFkYRAJPxtTs9seg",
+ "opdateret": "30.11.2026",
+ "originaler": [
+  "menukort-1.txt"
+ ]
+}

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pizzabakeren Gåseid</title>
+<style>
+  :root { --bg:#f7f6f3; --kort:#fff; --tekst:#1c1c1c; --svag:#6b6b6b; --linje:#e4e2dd; --ok:#1f7a4d;
+          --ok-bg:#e7f4ec; --nej:#b3261e; --nej-bg:#fbeceb; --valgt:#1c1c1c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,system-ui,"Segoe UI",sans-serif; background:var(--bg); color:var(--tekst);
+         padding:20px 16px 40px; line-height:1.4; }
+  .wrap { max-width:560px; margin:0 auto; }
+  header { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:14px; }
+  h1 { font-size:1.45rem; }
+  .sub { color:var(--svag); font-size:.85rem; margin-top:2px; }
+  .sprog { border:1px solid var(--linje); background:var(--kort); border-radius:20px; padding:6px 12px;
+           font-size:.85rem; cursor:pointer; white-space:nowrap; color:var(--tekst); }
+  .faner { display:flex; gap:6px; background:#ebe8e2; border-radius:12px; padding:4px; margin-bottom:14px; }
+  .fane { flex:1; text-align:center; padding:10px 6px; border-radius:9px; font-weight:600; font-size:.95rem;
+          cursor:pointer; color:var(--svag); border:0; background:transparent; }
+  .fane.on { background:var(--kort); color:var(--tekst); box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .boks { background:var(--kort); border:1px solid var(--linje); border-radius:14px; padding:14px; margin-bottom:14px; }
+  .boks h2 { font-size:1rem; margin-bottom:10px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { border:1px solid var(--linje); background:var(--kort); border-radius:20px; padding:8px 12px;
+          font-size:.9rem; cursor:pointer; user-select:none; }
+  .chip.on { background:var(--valgt); color:#fff; border-color:var(--valgt); }
+  .status { font-size:.9rem; color:var(--svag); margin:4px 2px 12px; }
+  .kat { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--svag); margin:18px 2px 8px; }
+  .ret { background:var(--kort); border:1px solid var(--linje); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+  .ret.nej { background:var(--nej-bg); border-color:#f1c9c6; }
+  .ret.ok { border-left:4px solid var(--ok); }
+  .top { display:flex; justify-content:space-between; gap:10px; }
+  .navn { font-weight:600; }
+  .ret.mb { padding:0; overflow:hidden; } .ret.mb .kropp { padding:12px 14px; }
+  .rbill { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; background:var(--linje); }
+  .pris { font-weight:600; white-space:nowrap; }
+  .beskr { color:var(--svag); font-size:.88rem; margin-top:2px; }
+  .info { font-size:.85rem; margin-top:6px; }
+  .info b { font-weight:600; }
+  .smaa { font-size:.78rem; color:var(--svag); margin-top:5px; }
+  .maerke { display:inline-block; font-size:.75rem; font-weight:700; border-radius:10px; padding:2px 8px; margin-top:6px; }
+  .m-ok { background:var(--ok-bg); color:var(--ok); }
+  .m-nej { background:#f4d4d1; color:var(--nej); }
+  .m-ukendt { background:#ece9e2; color:var(--svag); }
+  .knap { display:block; text-align:center; padding:14px; border-radius:12px; background:var(--valgt); color:#fff;
+          text-decoration:none; font-weight:600; margin:8px 0; }
+  .knap.lys { background:var(--kort); color:var(--tekst); border:1px solid var(--linje); }
+  .orig img { width:100%; border-radius:10px; border:1px solid var(--linje); margin-top:8px; }
+  .fod { color:var(--svag); font-size:.8rem; margin-top:22px; text-align:center; }
+  .fod a { color:var(--svag); }
+  .tom { text-align:center; color:var(--svag); padding:30px 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Pizzabakeren Gåseid</h1><div class="sub" id="opd"></div></div>
+    <button class="sprog" id="sprog">English</button>
+  </header>
+  <div class="faner" id="faner"></div>
+  <div id="indhold"></div>
+  <div class="fod"><span id="t-spoerg"></span><br><br><span id="t-drevet"></span> <a href="https://taplink.dk">taplink</a></div>
+</div>
+<script>
+var D = {"opdateret": "30.11.2026", "retter": [{"kategori": "Pizza", "navn": "01 Den enkle (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus", "pris": "40cm 189 kr / 30cm 137 kr / 20cm 65 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "01 Den enkle (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus", "pris": "189 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "02 Kvess (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, skinke, sjampinjong", "pris": "40cm 219 kr / 30cm 164 kr / 20cm 72 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "02 Kvess (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, skinke, sjampinjong", "pris": "219 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "03 Drømmen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, rød paprika", "pris": "40cm 233 kr / 30cm 174 kr / 20cm 76 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "03 Drømmen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, rød paprika", "pris": "233 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "04 Pizzabakeren Spesial (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, bacon", "pris": "40cm 259 kr / 30cm 190 kr / 20cm 83 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "04 Pizzabakeren Spesial (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, bacon", "pris": "259 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "05 Snadder (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, ananas", "pris": "40cm 253 kr / 30cm 188 kr / 20cm 80 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "05 Snadder (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, løk, ananas", "pris": "253 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "06 Mix (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, pepperoni, løk, rød paprika", "pris": "40cm 253 kr / 30cm 188 kr / 20cm 80 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "06 Mix (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, pepperoni, løk, rød paprika", "pris": "253 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "07 Meksikaneren (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, hvitløk, mais, chili, nacho chips", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "07 Meksikaneren (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, hvitløk, mais, chili, nacho chips", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "08 Biffen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, bacon, hvitløk", "pris": "40cm 285 kr / 30cm 200 kr / 20cm 90 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "08 Biffen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, bacon, hvitløk", "pris": "285 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "09 Den marinerte (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, sjampinjong, løk", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "09 Den marinerte (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert biff i strimler, sjampinjong, løk", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "10 Peppersvennen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, pepperbiff, sjampinjong, løk, rød paprika", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr", "allergener": ["gluten", "maelk", "sennep", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "10 Peppersvennen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, pepperbiff, sjampinjong, løk, rød paprika", "pris": "283 kr", "allergener": ["maelk", "sennep", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "11 Flammen (40/30/20 cm)", "beskrivelse": "Ost, tacosaus, kjøttdeig, jalapeño, nacho chips", "pris": "40cm 289 kr / 30cm 203 kr / 20cm 91 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "11 Flammen (glutenfri 30 cm)", "beskrivelse": "Ost, tacosaus, kjøttdeig, jalapeño, nacho chips", "pris": "289 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "12 Tacokyllingen (40/30/20 cm)", "beskrivelse": "Ost, tacosaus, marinert kylling, jalapeño, nacho chips", "pris": "40cm 289 kr / 30cm 203 kr / 20cm 92 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "12 Tacokyllingen (glutenfri 30 cm)", "beskrivelse": "Ost, tacosaus, marinert kylling, jalapeño, nacho chips", "pris": "289 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "13 Kokkens kylling (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling, løk, mais, sjampinjong", "pris": "40cm 273 kr / 30cm 195 kr / 20cm 86 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "13 Kokkens kylling (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling, løk, mais, sjampinjong", "pris": "273 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "14 Kokkens favoritt (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, luksusbacon, ananas", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "14 Kokkens favoritt (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, luksusbacon, ananas", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "16 Luksuskylling (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling, luksusbacon, løk, rød paprika", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "16 Luksuskylling (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling, luksusbacon, løk, rød paprika", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "17 Kyllingfarmen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling, chili, pesto, rødløk", "pris": "40cm 285 kr / 30cm 200 kr / 20cm 90 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "17 Kyllingfarmen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling, chili, pesto, rødløk", "pris": "285 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "18 Vegetarianeren (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, sjampinjong, rød paprika, mais, vårløk", "pris": "40cm 215 kr / 30cm 157 kr / 20cm 70 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "18 Vegetarianeren (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, sjampinjong, rød paprika, mais, vårløk", "pris": "215 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "20 Drengen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, skinke, bacon", "pris": "40cm 249 kr / 30cm 179 kr / 20cm 79 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "20 Drengen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, skinke, bacon", "pris": "249 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "21 Mr.X (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, pepperoni, løk, ananas", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "21 Mr.X (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, kjøttdeig, pepperoni, løk, ananas", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "22 Chorizo Spesial (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, chorizo, marinert biff, løk", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "22 Chorizo Spesial (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, chorizo, marinert biff, løk", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "23 Dobbeldekker (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, skinke, kjøttdeig, oregano", "pris": "40cm 263 kr / 30cm 189 kr / 20cm 83 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "23 Dobbeldekker (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, skinke, kjøttdeig, oregano", "pris": "263 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "24 Heit kylling (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, sterk og marinert kylling, bacon, ananas", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "24 Heit kylling (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, sterk og marinert kylling, bacon, ananas", "pris": "283 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "25 Chorizoen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, chorizo, pesto, oregano, rød paprika", "pris": "40cm 289 kr / 30cm 203 kr / 20cm 92 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "25 Chorizoen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, chorizo, pesto, oregano, rød paprika", "pris": "289 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "26 Tospannet (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, pepperoni, skinke, ananas", "pris": "40cm 249 kr / 30cm 181 kr / 20cm 80 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "26 Tospannet (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, pepperoni, skinke, ananas", "pris": "249 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "28 Hottentoppen (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, pepperbiff, pepperoni, rød paprika", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 89 kr", "allergener": ["gluten", "maelk", "sennep", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "28 Hottentoppen (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, pepperbiff, pepperoni, rød paprika", "pris": "283 kr", "allergener": ["maelk", "sennep", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "31 Kruttsterk (40/30/20 cm)", "beskrivelse": "Ost, chili-tomatsaus, sterk marinert kylling, rødløk, jalapeño", "pris": "40cm 273 kr / 30cm 195 kr / 20cm 86 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "31 Kruttsterk (glutenfri 30 cm)", "beskrivelse": "Ost, chili-tomatsaus, sterk marinert kylling, rødløk, jalapeño", "pris": "273 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "33 Kyllingkebaben (40/30/20 cm)", "beskrivelse": "Ost, chili-tomatsaus, krydret kylling, mais, rødløk, jalapeño, kebabdressing", "pris": "40cm 287 kr / 30cm 202 kr / 20cm 91 kr", "allergener": ["gluten", "maelk", "sennep", "selleri", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "33 Kyllingkebaben (glutenfri 30 cm)", "beskrivelse": "Ost, chili-tomatsaus, krydret kylling, mais, rødløk, jalapeño, kebabdressing", "pris": "287 kr", "allergener": ["maelk", "sennep", "selleri", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "34 Kokkens BBQ (40/30/20 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, rødløk, BBQ saus", "pris": "40cm 267 kr / 30cm 193 kr / 20cm 86 kr", "allergener": ["gluten", "maelk", "soja", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "34 Kokkens BBQ (glutenfri 30 cm)", "beskrivelse": "Ost, tomatsaus, marinert kylling og biff, rødløk, BBQ saus", "pris": "267 kr", "allergener": ["maelk", "soja", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "35 Krydderplanten (40/30/20 cm)", "beskrivelse": "Ost, chili-tomatsaus, krydret planteprotein, rødløk, pesto", "pris": "40cm 287 kr / 30cm 202 kr / 20cm 91 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "35 Krydderplanten (glutenfri 30 cm)", "beskrivelse": "Ost, chili-tomatsaus, krydret planteprotein, rødløk, pesto", "pris": "287 kr", "allergener": ["maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "50 Spekeskinka (40/30/20 cm)", "beskrivelse": "Ost, hvit saus, spekeskinke, rødløk, vårløk", "pris": "40cm 263 kr / 30cm 189 kr / 20cm 83 kr", "allergener": ["gluten", "maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "50 Spekeskinka (glutenfri 30 cm)", "beskrivelse": "Ost, hvit saus, spekeskinke, rødløk, vårløk", "pris": "263 kr", "allergener": ["maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "51 Tøffingen (40/30/20 cm)", "beskrivelse": "Ost, hvit saus, sterk marinert kylling, pepperoni, rødløk, chili, vårløk", "pris": "40cm 283 kr / 30cm 199 kr / 20cm 90 kr", "allergener": ["gluten", "maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "51 Tøffingen (glutenfri 30 cm)", "beskrivelse": "Ost, hvit saus, sterk marinert kylling, pepperoni, rødløk, chili, vårløk", "pris": "283 kr", "allergener": ["maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "52 Veggis (40/30/20 cm)", "beskrivelse": "Ost, hvit saus, rød paprika, mais, rødløk, chili, hvitløk, vårløk", "pris": "40cm 237 kr / 30cm 172 kr / 20cm 76 kr", "allergener": ["gluten", "maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "52 Veggis (glutenfri 30 cm)", "beskrivelse": "Ost, hvit saus, rød paprika, mais, rødløk, chili, hvitløk, vårløk", "pris": "237 kr", "allergener": ["maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza", "navn": "53 Kyllingdrømmen (40/30/20 cm)", "beskrivelse": "Ost, hvit saus, krydret kylling, bacon, løk, sjampinjong, hvitløk", "pris": "40cm 287 kr / 30cm 202 kr / 20cm 91 kr", "allergener": ["gluten", "maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Pizza glutenfri", "navn": "53 Kyllingdrømmen (glutenfri 30 cm)", "beskrivelse": "Ost, hvit saus, krydret kylling, bacon, løk, sjampinjong, hvitløk", "pris": "287 kr", "allergener": ["maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Vegansk pizza", "navn": "V-GF01 Den enkle vegansk (glutenfri 30 cm)", "beskrivelse": "Vegansk osteerstatning, tomatsaus; melke- og glutenfri bunn", "pris": "194 kr", "allergener": ["selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Vegansk pizza", "navn": "V-GF18 Vegetarianeren vegansk (glutenfri 30 cm)", "beskrivelse": "Vegansk ost, tomatsaus, sjampinjong, rød paprika, mais, vårløk; glutenfri bunn", "pris": "220 kr", "allergener": ["selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "101 Den single", "beskrivelse": "Ost, tomatsaus, oregano; tynn bunn", "pris": "99 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "102 Vinneren", "beskrivelse": "Ost, tomatsaus, pepperoni, rødløk, rød paprika, mais, oregano; tynn bunn", "pris": "125 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "103 Favoritten", "beskrivelse": "Ost, tomatsaus, skinke, sjampinjong, oregano; tynn bunn", "pris": "125 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "104 Opplevelsen", "beskrivelse": "Ost, tomatsaus, chorizo, rødløk, pesto, oregano; tynn bunn", "pris": "135 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "106 Blandingen", "beskrivelse": "Ost, tomatsaus, marinert kylling, pepperoni, rødløk, oregano; tynn bunn", "pris": "135 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "107 Løsningen", "beskrivelse": "Ost, tomatsaus, marinert biff, rødløk, sjampinjong, oregano; tynn bunn", "pris": "135 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "108 Entusiasten", "beskrivelse": "Ost, tomatsaus, rødløk, sjampinjong, mais, vårløk, oregano; tynn bunn", "pris": "135 kr", "allergener": ["gluten", "maelk", "selleri"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Porsjonspizza", "navn": "150 Sprekingen", "beskrivelse": "Ost, hvit saus, spekeskinke, rødløk, chili, vårløk, oregano; tynn bunn", "pris": "125 kr", "allergener": ["gluten", "maelk", "sennep", "aeg"], "kan_indeholde": [], "oplyst": true}, {"kategori": "Tilbehør", "navn": "Dressing (Cyber Monday-tilbud: stor eller glutenfri pizza + dressing)", "beskrivelse": "Tilbud: pizza + dressing samlet pris", "pris": "209 kr", "allergener": [], "kan_indeholde": [], "oplyst": false}], "originaler": ["menukort-1.txt"], "anmeld_url": "https://search.google.com/local/writereview?placeid=ChIJq6qqqs_aFkYRAJPxtTs9seg"};
+var A = [["gluten", "Gluten", "Gluten"], ["krebsdyr", "Krebsdyr", "Crustaceans"], ["aeg", "Æg", "Eggs"], ["fisk", "Fisk", "Fish"], ["jordnoedder", "Jordnødder", "Peanuts"], ["soja", "Soja", "Soy"], ["maelk", "Mælk", "Milk"], ["noedder", "Nødder", "Tree nuts"], ["selleri", "Selleri", "Celery"], ["sennep", "Sennep", "Mustard"], ["sesam", "Sesam", "Sesame"], ["svovl", "Sulfitter", "Sulphites"], ["lupin", "Lupin", "Lupin"], ["bloeddyr", "Bløddyr", "Molluscs"]];
+var T = {
+  da: { menu:"Menukort", allerg:"Allergener", anmeld:"Anmeld os", vaelg:"Jeg tåler ikke:",
+        spoerg:"Har du en alvorlig allergi, så spørg altid personalet, før du bestiller.",
+        drevet:"Drevet af", opd:"Opdateret", alle:"Vælg dine allergier, så viser vi, hvad du kan spise.",
+        passer:"retter passer til dig", ingen:"Ingen retter passer til dine valg - spørg personalet.",
+        indeh:"Indeholder", spor:"Kan indeholde spor af", ingenall:"Ingen af de 14 allergener",
+        ok:"Passer til dig", nej:"Indeholder noget, du ikke tåler", ukendt:"Ikke oplyst - spørg personalet",
+        visnej:"Vis også de {n} retter, du ikke kan spise",
+        venter:"Oplysningerne er på vej. Spørg personalet indtil da.", knap:"English",
+        orig:"Se det originale menukort", tak:"Tak for besøget! Vil du hjælpe os med en anmeldelse?",
+        anmeldknap:"Giv os en anmeldelse" },
+  en: { menu:"Menu", allerg:"Allergens", anmeld:"Review us", vaelg:"I can't have:",
+        spoerg:"If you have a severe allergy, always ask the staff before ordering.",
+        drevet:"Powered by", opd:"Updated", alle:"Select your allergies to see what you can eat.",
+        passer:"dishes suit you", ingen:"No dishes match your selection - please ask the staff.",
+        indeh:"Contains", spor:"May contain traces of", ingenall:"None of the 14 allergens",
+        ok:"Suits you", nej:"Contains something you can't have", ukendt:"Not stated - ask the staff",
+        visnej:"Also show the {n} dishes you can't have",
+        venter:"Information is on its way. Please ask the staff for now.", knap:"Dansk",
+        orig:"See the original menu", tak:"Thanks for visiting! Would you help us with a review?",
+        anmeldknap:"Leave us a review" }
+};
+var sprog = (navigator.language || "da").slice(0,2) === "da" ? "da" : "en";
+var fane = (location.hash || "").replace("#","") || D.start || "allerg";
+var valgt = {}, visNej = false;
+try { valgt = JSON.parse(localStorage.getItem("taplink-allergener") || "{}"); } catch (e) {}
+function navn(k) { for (var i=0;i<A.length;i++) if (A[i][0]===k) return sprog==="da" ? A[i][1] : A[i][2]; return k; }
+function esc(s) { var d=document.createElement("div"); d.textContent=s||""; return d.innerHTML; }
+function grupper(fn) {
+  var L = document.createElement("div"), kat = null;
+  (D.retter||[]).forEach(function (r) {
+    var el = fn(r); if (!el) return;  // 21-10: skjulte retter (passer ikke) - og ingen tom kategori-overskrift
+    if (r.kategori && r.kategori !== kat) { kat = r.kategori;
+      var h = document.createElement("div"); h.className = "kat"; h.textContent = kat; L.appendChild(h); }
+    L.appendChild(el);
+  });
+  return L;
+}
+function menu(t) {
+  var box = document.createElement("div");
+  if (!(D.retter||[]).length && !(D.originaler||[]).length) { box.innerHTML = '<div class="tom">' + t.venter + "</div>"; return box; }
+  box.appendChild(grupper(function (r) {
+    var el = document.createElement("div"); el.className = "ret";
+    var smaa = r.oplyst ? ((r.allergener||[]).length ? r.allergener.map(navn).join(" · ") : t.ingenall) : t.ukendt;
+    el.innerHTML = '<div class="top"><div class="navn">' + esc(r.navn) + '</div>' + (r.pris ? '<div class="pris">' + esc(r.pris) + "</div>" : "")
+      + "</div>" + (r.beskrivelse ? '<div class="beskr">' + esc(r.beskrivelse) + "</div>" : "") + '<div class="smaa">' + smaa + "</div>";
+    return el;
+  }));
+  (D.originaler||[]).forEach(function (f, i) {
+    var o = document.createElement("div"); o.className = "orig";
+    o.innerHTML = /\.(png|jpe?g|webp|gif)$/i.test(f) ? '<img src="' + f + '" alt="menu">' :
+      '<a class="knap lys" href="' + f + '" target="_blank" rel="noopener">' + t.orig + (D.originaler.length > 1 ? " " + (i+1) : "") + "</a>";
+    box.appendChild(o);
+  });
+  return box;
+}
+function allerg(t) {
+  var box = document.createElement("div");
+  var b = document.createElement("div"); b.className = "boks";
+  b.innerHTML = "<h2>" + t.vaelg + '</h2><div class="chips"></div>';
+  A.forEach(function (a) {
+    var c = document.createElement("span"); c.className = "chip" + (valgt[a[0]] ? " on" : ""); c.textContent = navn(a[0]);
+    c.onclick = function () { valgt[a[0]] = !valgt[a[0]]; visNej = false;
+      try { localStorage.setItem("taplink-allergener", JSON.stringify(valgt)); } catch (e) {} tegn(); };
+    b.querySelector(".chips").appendChild(c);
+  });
+  box.appendChild(b);
+  var st = document.createElement("div"); st.className = "status"; box.appendChild(st);
+  if (!(D.retter||[]).length) { box.insertAdjacentHTML("beforeend", '<div class="tom">' + t.venter + "</div>"); return box; }
+  var aktive = Object.keys(valgt).filter(function (k) { return valgt[k]; }), passer = 0, skjult = 0;
+  box.appendChild(grupper(function (r) {
+    var rammer = aktive.filter(function (k) { return (r.allergener||[]).indexOf(k) >= 0 || (r.kan_indeholde||[]).indexOf(k) >= 0; });
+    var tilst = !r.oplyst ? "ukendt" : (rammer.length ? "nej" : "ok");
+    if (tilst === "ok") passer++;
+    if (tilst === "nej" && !visNej) { skjult++; return null; }  // gæsten ser først det, de KAN spise (21-10)
+    var el = document.createElement("div");
+    el.className = "ret" + (r.billede ? " mb" : "") + (aktive.length ? (tilst === "nej" ? " nej" : (tilst === "ok" ? " ok" : "")) : "");
+    var info = !r.oplyst ? "" : "<b>" + t.indeh + ":</b> " + ((r.allergener||[]).length ? r.allergener.map(navn).join(", ") : t.ingenall);
+    if (r.oplyst && (r.kan_indeholde||[]).length) info += "<br><b>" + t.spor + ":</b> " + r.kan_indeholde.map(navn).join(", ");
+    var m = !aktive.length ? (r.oplyst ? "" : '<span class="maerke m-ukendt">' + t.ukendt + "</span>")
+          : '<span class="maerke m-' + tilst + '">' + t[tilst] + "</span>";
+    // 21-10 (Thomas: "menukortet og allergener er jo ens"): ÉN liste med billede, pris og beskrivelse
+    var krop = '<div class="top"><div class="navn">' + esc(r.navn) + '</div>' + (r.pris ? '<div class="pris">' + esc(r.pris) + "</div>" : "") + "</div>"
+      + (r.beskrivelse ? '<div class="beskr">' + esc(r.beskrivelse) + "</div>" : "") + (info ? '<div class="info">' + info + "</div>" : "") + m;
+    el.innerHTML = (r.billede ? '<img class="rbill" loading="lazy" src="' + esc(r.billede) + '" alt="' + esc(r.navn) + '">' : "")
+      + (r.billede ? '<div class="kropp">' + krop + "</div>" : krop);
+    return el;
+  }));
+  st.textContent = aktive.length ? (passer ? passer + " " + t.passer : t.ingen) : t.alle;
+  (D.originaler||[]).forEach(function (f, i) {
+    var o = document.createElement("div"); o.className = "orig";
+    o.innerHTML = '<a class="knap lys" href="' + f + '" target="_blank" rel="noopener">' + t.orig + (D.originaler.length > 1 ? " " + (i+1) : "") + "</a>";
+    box.appendChild(o);
+  });
+  if (skjult) { var vb = document.createElement("button"); vb.className = "sprog"; vb.style.marginTop = "6px";
+    vb.textContent = t.visnej.replace("{n}", skjult); vb.onclick = function () { visNej = true; tegn(); }; box.appendChild(vb); }
+  return box;
+}
+function anmeld(t) {
+  var box = document.createElement("div"); box.className = "boks";
+  box.innerHTML = "<h2>" + t.tak + '</h2><a class="knap" href="' + D.anmeld_url + '" target="_blank" rel="noopener">' + t.anmeldknap + "</a>";
+  return box;
+}
+function tegn() {
+  var t = T[sprog];
+  if (D.lukket) {  // abonnementet er ikke betalt - siden er midlertidigt lukket
+    document.getElementById("faner").innerHTML = "";
+    document.getElementById("indhold").innerHTML = '<div class="tom">' + (sprog === "da"
+      ? "Siden er midlertidigt lukket. Spørg personalet om allergener." : "This page is temporarily closed. Please ask the staff about allergens.") + "</div>";
+    return;
+  }
+  document.documentElement.lang = sprog;
+  document.getElementById("sprog").textContent = t.knap;
+  document.getElementById("t-spoerg").textContent = t.spoerg;
+  document.getElementById("t-drevet").textContent = t.drevet;
+  document.getElementById("opd").textContent = D.opdateret ? t.opd + " " + D.opdateret : "";
+  var faner = [["allerg", t.allerg]].concat(D.anmeld_url ? [["anmeld", t.anmeld]] : []);  // 21-10: Menukort-fanen er lagt sammen med Allergener
+  if (!faner.some(function (f) { return f[0] === fane; })) fane = "allerg";
+  var F = document.getElementById("faner"); F.innerHTML = "";
+  faner.forEach(function (f) {
+    var b = document.createElement("button"); b.className = "fane" + (f[0] === fane ? " on" : ""); b.textContent = f[1];
+    b.onclick = function () { fane = f[0]; history.replaceState(null, "", "#" + fane); tegn(); };
+    F.appendChild(b);
+  });
+  var I = document.getElementById("indhold"); I.innerHTML = "";
+  I.appendChild(fane === "menu" ? menu(t) : fane === "anmeld" ? anmeld(t) : allerg(t));
+}
+document.getElementById("sprog").onclick = function () { sprog = sprog === "da" ? "en" : "da"; tegn(); };
+tegn();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+ "navn": "Villa22",
+ "retter": [
+  {
+   "kategori": "Frokost",
+   "navn": "Lunch di Bar Negroni – blanding af varme og kolde retter og dagens pizza",
+   "beskrivelse": "Til deling rundt om bordet, første lunsj 30. august",
+   "pris": "389 kr per person",
+   "allergener": [],
+   "kan_indeholde": [],
+   "oplyst": false
+  }
+ ],
+ "anmeld_url": "",
+ "opdateret": "01.12.2026",
+ "originaler": [
+  "menukort-1.jpg"
+ ]
+}
